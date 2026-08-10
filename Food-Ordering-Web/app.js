@@ -23,8 +23,7 @@ app.use(cookieParser());
 app.use(fileUpload());
 
 // Database Connection
-const connection = mysql.createConnection
-connection.connect();
+
 
 /*****************************  User-End Portal ***************************/
 
