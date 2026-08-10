@@ -23,12 +23,7 @@ app.use(cookieParser());
 app.use(fileUpload());
 
 // Database Connection
-const connection = mysql.createConnection({
-  host: "localhost",
-  user: "root",
-  password: "root2",
-  database: "foodorderingwesitedb",
-});
+const connection = mysql.createConnection
 connection.connect();
 
 /*****************************  User-End Portal ***************************/
