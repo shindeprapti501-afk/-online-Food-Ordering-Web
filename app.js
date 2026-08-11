@@ -22,14 +22,15 @@ app.use(express.json());
 app.use(cookieParser());
 app.use(fileUpload());
 
-// Database Connection
-const connection = mysql.createConnection({
-  host: "localhost",
-  user: "root",
-  password: "root2",
-  database: "foodorderingwesitedb",
+
+var connection = mysql.createConnection({
+    host: process.env.MYSQLHOST,
+    port: process.env.MYSQLPORT,
+    user: process.env.MYSQLUSER,
+    password: process.env.MYSQLPASSWORD,
+    database: process.env.MYSQLDATABASE
 });
-connection.connect();
+
 
 /*****************************  User-End Portal ***************************/
 
